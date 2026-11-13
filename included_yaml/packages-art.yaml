@@ -1,57 +1,57 @@
 packages:
   art:
     require:
-    - '@=3.15.01'
+    - '@3.15.01'
   art-root-io:
     require:
-    - '@=1.14.02'
+    - '@1.14.02'
   canvas:
     require:
-    - '@=3.17.01'
+    - '@3.17.01'
   canvas-root-io:
     require:
-    - '@=1.14.02'
+    - '@1.14.02'
   cetlib:
     require:
-    - '@=3.19.00'
+    - '@3.19.00'
   cetlib-except:
     require:
-    - '@=1.10.00'
+    - '@1.10.00'
   cetmodules:
     require:
     - '@3'
   critic:
     require:
-    - '@=2.14.02'
+    - '@2.14.02'
   messagefacility:
     require:
-    - '@=2.11.01'
+    - '@2.11.01'
   fhicl-cpp:
     require:
-    - '@=4.19.02'
+    - '@4.19.02'
   gallery:
     require:
-    - '@=1.23.02'
+    - '@1.23.02'
   ifdh-art:
     require:
-    - '@=2.18.03'
+    - '@2.18.03'
   hep-concurrency:
     require:
-    - '@=1.10.00'
+    - '@1.10.00'
 
   # art/critic dependencies
   clhep:
     require:
-    - '@=2.4.7.2'
+    - '@2.4.7.2'
   ifbeam:
     require:
-    - '@=2.6.4'
+    - '@2.6.4'
   ifdhc:
     require:
-    - '@=2.8.1'
+    - '@2.8.1'
   ifdhc-config:
     require:
-    - '@=2.8.1'
+    - '@2.8.1'
   nucondb:
     require:
     - '@=2.6.4'
